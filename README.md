@@ -8,7 +8,7 @@
 
 <br>
 
-![Korad Workstation Screenshot](docs/screenshot.png)
+![Korad Workstation Screenshot](docs/screenshot.jpg)
 
 </div>
 
