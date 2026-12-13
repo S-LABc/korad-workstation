@@ -16,6 +16,8 @@
 
 ## English
 
+* The app code was written using AI.
+
 ### Features
 
 * **Real-Time Control:** Set output voltage and current, toggle output (`OUTPUT`), monitor `CV`/`CC` modes, and manage hardware protections (`OVP`, `OCP`).
@@ -82,6 +84,8 @@ Voltage_V,Current_A,Duration_s
 ---
 
 ## Русский
+
+* Код приложения был написан с использованием ИИ.
 
 **[English](#english)** | **Русский**
 
