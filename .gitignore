@@ -1,0 +1,42 @@
+# Folders CMake and FetchContent
+build/
+out/
+cmake-build-*/
+_deps/
+
+# Target folders from CMakeLists.txt
+Release/
+Debug/
+RelWithDebInfo/
+MinSizeRel/
+
+# Visual Studio / MSVC
+.vs/
+CMakeSettings.json
+CMakeUserPresets.json
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.user
+*.suo
+*.pdb
+*.ilk
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.tlog
+*.lastbuildstate
+
+# Application settings and logs
+korad_settings.ini
+imgui.ini
+*.csv
+!example*.csv
+
+# System files
+Thumbs.db
+Desktop.ini
+.DS_Store
